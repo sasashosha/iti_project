@@ -1,0 +1,25 @@
+﻿@{
+    ViewData["Title"] = "Details";
+}
+
+<h1>Details</h1>
+@model Product
+<div class="card mb-4 shadow-sm">
+    <div class="row g-0">
+        
+        <div class="col-md-8">
+            <div class="card-body">
+                <h2 class="card-title">@Model.Title</h2>
+                <h4 class=" text-muted">
+                    $@Model.Price.ToString("F2")
+                </h4>
+                <p class="card-text">@Model.Description</p>
+                <p class="card-text"><strong>Available Quantity:</strong> @Model.Quantity</p>
+                <p class="card-text"><strong>Category ID:</strong> @Model.CategoryId</p>
+                <div class="d-flex gap-2">
+                    <a asp-action="Index" class="btn btn-secondary">Back to List</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
